@@ -2,7 +2,8 @@ This wiki summarizes the different steps needed for installing MDANSE from sourc
 It tries to install the less as possible dependencies on the system using pip as much as possible.
 
 Prerequesites:
-* having python2 installed on the system
+* python2 installed on the system
+* gcc, g++ installed
 
 First install NetCDF alongside with its headers:
 * sudo apt install libnetcdf-dev
@@ -44,18 +45,3 @@ Clone the MDANSE directory and install it under the mdanse venv:
 * cd MDANSE
 * python setup.py build
 * python setup.py install
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
