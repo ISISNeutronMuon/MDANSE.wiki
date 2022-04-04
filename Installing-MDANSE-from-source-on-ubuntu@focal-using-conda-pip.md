@@ -3,6 +3,7 @@ This wiki summarizes the different steps needed for installing MDANSE from sourc
 Prerequesites:
 
 * conda installed
+* gcc, g++ installed
 
 First install NetCDF alongside with its headers:
 
