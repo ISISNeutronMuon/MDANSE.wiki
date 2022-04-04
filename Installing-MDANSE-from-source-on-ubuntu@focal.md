@@ -1,15 +1,15 @@
-This wiki summarizes the different step needed for installing MDANSE from source on ubuntu focal (20.04).
-It tries to install the less as possible dependencies on your system using pip as much as possible.
+This wiki summarizes the different steps needed for installing MDANSE from source on ubuntu focal (20.04).
+It tries to install the less as possible dependencies on the system using pip as much as possible.
 
 Prerequesites:
-* having python2 installed on your system
+* having python2 installed on the system
 
 First install NetCDF alongside with its headers:
 * sudo apt install libnetcdf-dev
 * sudo updatedb
 
 Then install wxPython from source:
-* Pick up the latest wxPython 3 (3.0.2) tarball [here](https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/)
+* Pick up the latest wxPython 3 (3.0.2) source tarball [here](https://sourceforge.net/projects/wxpython/files/wxPython/3.0.2.0/)
 * tar xvjf wxPython-src-3.0.2.0.tar.bz2
 * cd wxPython-src-3.0.2.0
 * ./configure
